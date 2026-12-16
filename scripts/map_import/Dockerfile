@@ -1,4 +1,4 @@
-FROM ghcr.io/osgeo/gdal:ubuntu-full-3.11.4@sha256:ddf2d45467bc7d17172305e5f49fd4539dc5c62ffa512ae45c205f74f2f7de02 AS base
+FROM ghcr.io/osgeo/gdal:ubuntu-full-3.13.4@sha256:6bd883215351afb34f7169ff6b322f87459f751e38740c7060164f1cbcb4db93 AS base
 # Only the signed Ubuntu repository is needed for pip. The pinned GDAL image's
 # optional Arrow repository has its own key lifecycle and is not a dependency.
 COPY requirements.lock /requirements.lock
